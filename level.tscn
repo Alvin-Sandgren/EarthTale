@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://4srwgr2dgbyc"]
+
+[ext_resource type="Texture2D" uid="uid://dg5siaapfgu18" path="res://download.jpg" id="1_vonw3"]
+[ext_resource type="PackedScene" uid="uid://dwurnii7kpd6g" path="res://Player.tscn" id="2_oi3di"]
+
+[node name="Level" type="Node2D" unique_id=1154762261]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1110596679]
+position = Vector2(573.49994, 325)
+scale = Vector2(0.9495867, 0.77884614)
+texture = ExtResource("1_vonw3")
+
+[node name="Player" parent="." unique_id=663133513 instance=ExtResource("2_oi3di")]
+position = Vector2(513, 350)

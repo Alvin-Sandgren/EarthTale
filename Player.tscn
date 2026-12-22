@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dwurnii7kpd6g"]
+
+[ext_resource type="Texture2D" uid="uid://8yj8v148ljt6" path="res://images-Photoroom.png" id="1_xhfnw"]
+
+[node name="Player" type="Node2D" unique_id=663133513]
+position = Vector2(167, 72)
+
+[node name="Bestegensprite" type="Sprite2D" parent="." unique_id=593734950]
+position = Vector2(-3.874302e-06, 1.1920929e-07)
+scale = Vector2(0.23715414, 0.20583336)
+texture = ExtResource("1_xhfnw")
